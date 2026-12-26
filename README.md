@@ -569,7 +569,7 @@ This project is open-sourced under the **MIT License**. See the [LICENSE](LICENS
 ```bibtex
 @article{chennai_lulc_swin_2025,
   title={Multi-Temporal LULC Classification and Bi-Temporal Semantic Change Detection via Siamese Swin Transformer with Unsupervised Water-Gated CVA},
-  author={Hareesh Reddy Vaka,R.Guru Mohith,V.H.Lalith Indraneel},
+  authors={Hareesh Reddy Vaka,R.Guru Mohith,V.H.Lalith Indraneel},
   journal={GitHub Repository: Hareeshreddyvaka/lulc-chennai},
   year={2025},
   url={https://github.com/Hareeshreddyvaka/lulc-chennai}
